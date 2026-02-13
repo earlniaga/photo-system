@@ -3,21 +3,27 @@
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
-            <file>file:/D:/ASH/GUI/EPBS/src/MANAGEMENT/Setting.java</file>
-            <file>file:/D:/ASH/GUI/EPBS/src/BOOKING/Receipt.java</file>
-            <file>file:/D:/ASH/GUI/EPBS/src/MANAGEMENT/Clients.java</file>
-            <file>file:/D:/ASH/GUI/EPBS/src/AUTHENTICATION/LOGIN.java</file>
-            <file>file:/D:/ASH/GUI/EPBS/src/DASHBOARDS/Staff_Dashboard.java</file>
-            <file>file:/D:/ASH/GUI/EPBS/src/CONFIG/AnswerHashing.java</file>
-            <file>file:/D:/ASH/GUI/EPBS/src/MANAGEMENT/Bookings_Staff.java</file>
-            <file>file:/D:/ASH/GUI/EPBS/src/BOOKING/Client.java</file>
-            <file>file:/D:/ASH/GUI/EPBS/src/BOOKING/Pack.java</file>
-            <file>file:/D:/ASH/GUI/EPBS/src/BOOKING/Book_Update.java</file>
-            <file>file:/D:/ASH/GUI/EPBS/src/MANAGEMENT/Bookings.java</file>
-            <file>file:/D:/ASH/GUI/EPBS/src/CONFIG/panelPrinter.java</file>
-            <file>file:/D:/ASH/GUI/EPBS/src/DASHBOARDS/Admin_Dashboard.java</file>
-            <file>file:/D:/ASH/GUI/EPBS/src/SETTINGS/Update_Acc.java</file>
-            <file>file:/D:/ASH/GUI/EPBS/src/MANAGEMENT/Logs.java</file>
+            <file>file:/D:/new%20system/EPBS/src/DASHBOARDS/Admin_Dashboard.java</file>
+            <file>file:/D:/new%20system/EPBS/src/PHOTOS/logout.png</file>
+            <file>file:/D:/new%20system/EPBS/src/PHOTOS/logout_u.png</file>
+            <file>file:/D:/new%20system/EPBS/src/ColorGrading/Light_Yellow.java</file>
+            <file>file:/D:/new%20system/EPBS/src/CRUD/Edit_Package.java</file>
+            <file>file:/D:/new%20system/EPBS/src/PHOTOS/logo1%20(2).png</file>
+            <file>file:/D:/new%20system/EPBS/src/AUTHENTICATION/forgotPassword.java</file>
+            <file>file:/D:/new%20system/EPBS/src/ColorGrading/Gradient2.java</file>
+            <file>file:/D:/new%20system/EPBS/src/BOOKING/Photo.java</file>
+            <file>file:/D:/new%20system/EPBS/src/PHOTOS/logo.png</file>
+            <file>file:/D:/new%20system/EPBS/src/ColorGrading/Gradient1.java</file>
+            <file>file:/D:/new%20system/EPBS/src/PHOTOS/logo1.png</file>
+            <file>file:/D:/new%20system/EPBS/src/PHOTOS/log-file.png</file>
+            <file>file:/D:/new%20system/EPBS/src/AUTHENTICATION/LOGIN.java</file>
+            <file>file:/D:/new%20system/EPBS/src/PHOTOS/lockxxx.png</file>
+            <file>file:/D:/new%20system/EPBS/src/AUTHENTICATION/REGISTRATION.java</file>
+            <file>file:/D:/new%20system/EPBS/src/DASHBOARDS/Staff_Dashboard.java</file>
+            <file>file:/D:/new%20system/EPBS/src/CRUD/Add_users.java</file>
+            <file>file:/D:/new%20system/EPBS/src/PHOTOS/logout_black.png</file>
+            <file>file:/D:/new%20system/EPBS/src/CRUD/Add_Photographer.java</file>
+            <file>file:/D:/new%20system/EPBS/src/AUTHENTICATION/Questions.java</file>
         </group>
     </open-files>
 </project-private>

@@ -172,6 +172,7 @@ public class LOGIN extends javax.swing.JFrame {
         close = new javax.swing.JLabel();
         log = new Swing.Button();
         BG1 = new javax.swing.JLabel();
+        jPanel1 = new javax.swing.JPanel();
 
         jLabel3.setText("jLabel3");
 
@@ -182,6 +183,15 @@ public class LOGIN extends javax.swing.JFrame {
 
         jLabel1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/PHOTOS/logo1.png"))); // NOI18N
+        jLabel1.addAncestorListener(new javax.swing.event.AncestorListener() {
+            public void ancestorMoved(javax.swing.event.AncestorEvent evt) {
+            }
+            public void ancestorAdded(javax.swing.event.AncestorEvent evt) {
+                jLabel1AncestorAdded(evt);
+            }
+            public void ancestorRemoved(javax.swing.event.AncestorEvent evt) {
+            }
+        });
         LOGIN.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(80, 80, 840, -1));
 
         Name.setFont(new java.awt.Font("Copperplate Gothic Bold", 1, 25)); // NOI18N
@@ -346,6 +356,19 @@ public class LOGIN extends javax.swing.JFrame {
         BG1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/PHOTOS/Magazine.png"))); // NOI18N
         BG1.setAutoscrolls(true);
         LOGIN.add(BG1, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, -1, -1));
+
+        javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
+        jPanel1.setLayout(jPanel1Layout);
+        jPanel1Layout.setHorizontalGroup(
+            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 100, Short.MAX_VALUE)
+        );
+        jPanel1Layout.setVerticalGroup(
+            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 100, Short.MAX_VALUE)
+        );
+
+        LOGIN.add(jPanel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(850, 70, -1, -1));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
@@ -548,6 +571,10 @@ public class LOGIN extends javax.swing.JFrame {
        log.setBackground(hoverColor);
     }//GEN-LAST:event_logMouseExited
 
+    private void jLabel1AncestorAdded(javax.swing.event.AncestorEvent evt) {//GEN-FIRST:event_jLabel1AncestorAdded
+        // TODO add your handling code here:
+    }//GEN-LAST:event_jLabel1AncestorAdded
+
     /**
      * @param args the command line arguments
      */
@@ -597,6 +624,7 @@ public class LOGIN extends javax.swing.JFrame {
     private javax.swing.JLabel forgot;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel3;
+    private javax.swing.JPanel jPanel1;
     private Swing.Button log;
     private javax.swing.JLabel mini;
     private javax.swing.JLabel new_user;
